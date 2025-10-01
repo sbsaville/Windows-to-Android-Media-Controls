@@ -1,0 +1,4 @@
+#define IDI_APPICON 101
+#define WM_TRAYICON (WM_USER + 1)
+#define ID_TRAYICON 1
+#define IDC_PLAYPAUSE_BUTTON 102
